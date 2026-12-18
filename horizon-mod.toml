@@ -1,0 +1,15 @@
+id = "shape_miner"
+name = "Shape Miner"
+version = "1.0.0"
+description = "Mine more than one block at a time: a whole vein or tree, a 3x3, a small tunnel or a staircase up or down. Turn it on with /shapeminer toggle, or hold the key of the Shape Miner Keys mod. Ores follow Fortune and Silk Touch."
+authors = ["fohystanXD"]
+api = "0.3"
+side = "server"
+capabilities = ["players", "world", "server-commands"]
+minecraft = "26.3"
+license = "MIT"
+
+[contact]
+homepage = "https://github.com/fohystanXD/VPPPP"
+sources = "https://github.com/fohystanXD/VPPPP"
+issues = "https://github.com/fohystanXD/VPPPP/issues"
